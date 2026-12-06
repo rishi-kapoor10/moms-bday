@@ -1,0 +1,45 @@
+:root {
+  /* Core Palette */
+  --color-ivory: #faf6ef;
+  --color-cream: #f2e8da;
+  --color-rose: #c98f8c;
+  --color-dusty-pink: #e7c7c3;
+  --color-gold: #c6a66b;
+  --color-gold-light: #e5d2aa;
+  --color-cocoa: #514038;
+  --color-cocoa-soft: #756258;
+  --color-cocoa-muted: #98867c;
+  --color-navy: #10172d;
+  --color-navy-deep: #090e1d;
+  --color-navy-soft: #1a2442;
+  --color-starlight: #f6eedf;
+  --color-paper: #fffdf9;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-hand: 'Caveat', 'Brush Script MT', 'Segoe Script', cursive;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --shadow-soft: 0 12px 36px -10px rgba(81, 64, 56, 0.12);
+  --shadow-card: 0 20px 50px -15px rgba(81, 64, 56, 0.16);
+  --shadow-polaroid: 0 14px 28px -8px rgba(81, 64, 56, 0.18), 0 4px 10px -4px rgba(81, 64, 56, 0.1);
+  --shadow-night: 0 20px 50px -12px rgba(4, 7, 18, 0.65);
+
+  /* Transitions */
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-gentle: cubic-bezier(0.37, 0, 0.63, 1);
+
+  /* Z-index layers */
+  --z-bg: 1;
+  --z-particles: 5;
+  --z-content: 10;
+  --z-chrome: 40;
+  --z-modal: 80;
+  --z-transition: 100;
+}

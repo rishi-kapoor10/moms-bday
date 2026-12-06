@@ -1,0 +1,195 @@
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInSoft {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes flameFlicker {
+  0%,
+  100% {
+    transform: translateX(-50%) scale(1) rotate(-1.5deg);
+    opacity: 0.96;
+  }
+  25% {
+    transform: translateX(-50%) scale(1.04, 0.97) rotate(1.5deg);
+    opacity: 1;
+  }
+  50% {
+    transform: translateX(-50%) scale(0.97, 1.05) rotate(-0.8deg);
+    opacity: 0.92;
+  }
+  75% {
+    transform: translateX(-50%) scale(1.02, 0.98) rotate(1.2deg);
+    opacity: 0.98;
+  }
+}
+
+@keyframes flameOut {
+  0% {
+    transform: translateX(-50%) scale(1);
+    opacity: 1;
+  }
+  40% {
+    transform: translateX(-44%) scale(0.8, 1.25) skewX(12deg);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateX(-40%) scale(0.15, 0.1);
+    opacity: 0;
+  }
+}
+
+@keyframes smokeCurl {
+  0% {
+    transform: translate(-50%, 0) scale(0.5);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.58;
+  }
+  65% {
+    transform: translate(-38%, -32px) scale(1.15);
+    opacity: 0.34;
+  }
+  100% {
+    transform: translate(-62%, -64px) scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes starPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 1;
+  }
+}
+
+@keyframes starHalo {
+  0%,
+  100% {
+    transform: scale(0.92);
+    opacity: 0.35;
+  }
+  50% {
+    transform: scale(1.25);
+    opacity: 0.65;
+  }
+}
+
+@keyframes cakeCelebrate {
+  0% {
+    transform: scale(1);
+  }
+  35% {
+    transform: scale(1.025);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes goldenBurst {
+  0% {
+    transform: scale(0.75);
+    opacity: 0;
+  }
+  40% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+@keyframes paperReveal {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes sunbeamSway {
+  0%,
+  100% {
+    opacity: 0.48;
+    transform: translate3d(0, 0, 0) rotate(-14deg);
+  }
+  50% {
+    opacity: 0.65;
+    transform: translate3d(10px, -6px, 0) rotate(-13deg);
+  }
+}
+
+.reveal-stagger > * {
+  opacity: 0;
+  animation: fadeInUp 0.9s var(--ease-silk) forwards;
+}
+
+.reveal-stagger > *:nth-child(1) {
+  animation-delay: 0.08s;
+}
+.reveal-stagger > *:nth-child(2) {
+  animation-delay: 0.22s;
+}
+.reveal-stagger > *:nth-child(3) {
+  animation-delay: 0.38s;
+}
+.reveal-stagger > *:nth-child(4) {
+  animation-delay: 0.54s;
+}
+.reveal-stagger > *:nth-child(5) {
+  animation-delay: 0.7s;
+}
+.reveal-stagger > *:nth-child(6) {
+  animation-delay: 0.86s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal-stagger > * {
+    opacity: 1;
+    transform: none;
+  }
+}
